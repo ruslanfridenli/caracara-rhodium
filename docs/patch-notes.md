@@ -8,3 +8,4 @@
 - patch 9 — ferret hyper — rust stats cli
 - patch 10 — ferret hyper — rust stats cli
 - patch 11 — ferret hyper — rust stats cli
+- patch 12 — ferret hyper — rust stats cli
