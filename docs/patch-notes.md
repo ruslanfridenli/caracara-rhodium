@@ -27,3 +27,4 @@
 - patch 28 — ferret hyper — rust stats cli
 - patch 29 — ferret hyper — rust stats cli
 - patch 30 — ferret hyper — rust stats cli
+- patch 31 — ferret hyper — rust stats cli
